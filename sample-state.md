@@ -36,11 +36,20 @@
     list_comments: {
         1: {
            id: 1,
-           body: "What a great list" 
+           body: "What a great list", 
            userId: 2,
            listId: 1
         }
     },
+    list_items: {
+        1: {
+           id: 1,
+           title: "Candy Land"
+           body: "This game is my daughter's favorite", 
+           userId: 2,
+           listId: 1
+        }
+    }
   }
 }
 
