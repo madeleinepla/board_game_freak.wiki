@@ -98,7 +98,7 @@
 * `belongs_to list_item`
 * `belongs_to user`
 
-## `list_comments`
+## `list_item_comments`
 |  column name  | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
