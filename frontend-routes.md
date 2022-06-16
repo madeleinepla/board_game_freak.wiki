@@ -1,8 +1,20 @@
 * `/`
    * `Splash`
-* `/`
-   * `Splash`
-* `/`
-   * `Splash`
-* `/`
-   * `Splash`
+* `/login`
+   * `SessionForm`
+* `/signup`
+   * `SessionForm`
+* `/users/:userId`
+   * `ProfileComponent`
+* `/games`
+   * `GameIndex`
+* `/games/:id`
+   * `GameShow`
+* `/lists`
+   * `ListIndex`
+* `/lists/:id`
+   * `ListShow`
+* `/lists/new`
+   * `ListForm`
+* `/lists/:id/edit`
+   * `ListForm`
