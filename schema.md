@@ -16,6 +16,16 @@
 * `has_many likes`
 * `has_many comments`
 
+## `games`
+|  column name  | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `title`       | string    | not null                       |
+| `body`        | string    | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+* `has_many list_items`
+
 ## `lists`
 |  column name  | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -64,11 +74,15 @@
 | `title`       | string    | not null                       |
 | `body`        | string    | not null                       |
 | `list_id`     | integer   | not null, indexed, foreign key |
+| `game_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 * `list_id` references `lists`
+* `game_id` references `games`
 * index on `list_id`
+* index on `game_id`
 * `belongs_to list`
+* `belongs_to game`
 
 ## `list_item_likes`
 |  column name  | data type | details                        |
