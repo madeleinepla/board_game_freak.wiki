@@ -50,6 +50,15 @@
            listId: 1
         }
     }
+  },
+  session: {
+    id: null,
+  },
+  ui: {
+    modalOpen: true
+  },
+  errors: {
+    session: ["Invalid credentials"]
   }
 }
 
