@@ -21,7 +21,17 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `title`       | string    | not null                       |
-| `body`        | string    | not null                       |
+| `tagline`     | text      | not null                       |
+| `description` | text      | not null                       |
+| `year`        | integer   | not null                       |
+| `designer`    | string    | not null                       |
+| `artist`      | string    | not null                       |
+| `publisher`   | string    | not null                       |
+| `min_players` | integer   | not null                       |
+| `max_players` | integer   | not null                       |
+| `min_playtime`| integer   | not null                       |
+| `max_playtime`| integer   | not null                       |
+| `age`         | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 * `has_many list_items`
