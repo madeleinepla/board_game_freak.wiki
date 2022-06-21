@@ -1,6 +1,6 @@
 # Welcome to the BoardGameFreak wiki!
 
-[Heroku Website] (https://board-game-freak1.herokuapp.com/#/)
+[Heroku Website](https://board-game-freak1.herokuapp.com/#/)
 
 ## Design Docs
 * [MVP List](https://github.com/madeleinepla/board_game_freak/wiki/mvp-list)
