@@ -107,17 +107,3 @@
 * index on `[list_item_id, :user_id], unique: true`
 * `belongs_to list_item`
 * `belongs_to user`
-
-## `list_item_comments`
-|  column name  | data type | details                        |
-|---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `body`        | string    | not null                       |
-| `user_id`     | integer   | not null, indexed, foreign key |
-| `list_item_id`| integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
-* `user_id` references `users`
-* `list_item_id` references `list_items`
-* `belongs_to list_item`
-* `belongs_to user`
