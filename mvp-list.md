@@ -17,8 +17,8 @@ BoardGameFreak, a BoardGameGeek clone, is an online forum for board gaming hobby
 ## 5. Likes & Comments (06/27/22, 2 days)
 * Logged in users can like and comment on an entire List or on individual games on the list
 * Likes and comments are displayed under each game or at the bottom of the page
-## 6. Profiles (06/28/22, 1 day)
+## 6. Ratings (06/28/22, 1 day)
+* Logged in users can rate games, edit/delete their rating, and see the average of game ratings on the game index page
+## 7. Profiles (06/29/22, 1 day)
 * Users have a profile that displays the Lists they've made, their board game collection, their average ratings of games, and more
-## 7. Search (06/29/22, 1 day)
-* Users can search for games by title through the search bar
 ## 8. Production README (06/30/22, 1 day)
