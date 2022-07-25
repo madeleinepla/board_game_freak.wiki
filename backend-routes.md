@@ -28,6 +28,3 @@
 ### `list_item_likes`
 * `POST /api/list_item_likes` - like a list item
 * `DELETE /api/list_item_likes/:id` - unlike a list item
-### `list_item_comments`
-* `POST /api/list_item_comments` - comment on a list item
-* `DELETE /api/list_item_comments/:id` - remove a comment on a list item
